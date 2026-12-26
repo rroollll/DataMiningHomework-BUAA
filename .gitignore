@@ -1,0 +1,7 @@
+.DS_Store
+.venv/
+__pycache__/
+*.py[cod]
+/DM_2026_Dataset
+/任务*/results/
+/任务*/figures/
