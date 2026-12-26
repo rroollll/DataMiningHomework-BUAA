@@ -1,7 +1,5 @@
 # 数据挖掘导论 2026 课程大作业
 
-石若霖（24373369，计算机学院）
-
 - [代码仓库（GitHub）](https://github.com/rroollll/DataMiningHomework-BUAA)
 - [实现报告 PDF](docs/数据挖掘导论课程报告.pdf)
 - [小组分工说明 PDF](docs/小组分工说明.pdf)
